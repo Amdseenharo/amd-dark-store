@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMD Dark Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .smoke {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 200%;
+      pointer-events: none;
+      background:
+        radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 40%),
+        radial-gradient(circle, rgba(255,0,0,0.12) 0%, transparent 45%);
+      filter: blur(40px);
+      animation: smokeMove 18s linear infinite;
+      z-index: 0;
+    }
+
+    header, .hero, .section, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(180deg, #160000, #050505);
+    }
+
+    .logo {
+      font-size: 65px;
+      font-weight: 900;
+      color: #ff1a1a;
+      letter-spacing: 8px;
+      animation: glow 2s infinite alternate;
+      text-shadow: 0 0 20px red;
+    }
+
+    header p {
+      color: #aaa;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: radial-gradient(circle, #4b0000, #050505);
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      color: #fff;
+      text-shadow: 0 0 15px red;
+    }
+
+    .hero p {
+      margin: 20px;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 35px;
+      border-radius: 50px;
+      background: #ff0000;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 25px red;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .card {
+      width: 280px;
+      background: #111;
+      border: 1px solid #400;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 0 25px rgba(255,0,0,.25);
+    }
+
+    .card h2 {
+      color: #ff3333;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #bbb;
+    }
+
+    .card .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #777;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px red, 0 0 20px red;
+      }
+      to {
+        text-shadow: 0 0 30px #ff0000, 0 0 60px #ff3300;
+      }
+    }
+
+    @keyframes smokeMove {
+      0% {
+        transform: translate(-10%, -10%) rotate(0deg);
+      }
+      50% {
+        transform: translate(-30%, -20%) rotate(180deg);
+      }
+      100% {
+        transform: translate(-10%, -10%) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="smoke"></div>
+
+  <header>
+    <div class="logo">AMD</div>
+    <p>Dark Premium Business Store</p>
+  </header>
+
+  <section class="hero">
+    <h1>ENTER THE AMD WORLD</h1>
+    <p>Power • Style • Quality Products</p>
+    <a class="btn" href="https://wa.me/923252070770">ORDER NOW</a>
+  </section>
+
+  <section class="section">
+    <h1>🔥 FEATURED ITEMS 🔥</h1>
+    <div class="products">
+      <div class="card">
+        <h2>Premium Item</h2>
+        <p>High Quality Product</p>
+        <a class="btn" href="https://wa.me/923252070770">Buy</a>
+      </div>
+
+      <div class="card">
+        <h2>New Arrival</h2>
+        <p>Latest Collection</p>
+        <a class="btn" href="https://wa.me/923252070770">Buy</a>
+      </div>
+
+      <div class="card">
+        <h2>Exclusive</h2>
+        <p>Limited Stock</p>
+        <a class="btn" href="https://wa.me/923252070770">Buy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © AMD Premium Store
+  </footer>
+</body>
+</html>
